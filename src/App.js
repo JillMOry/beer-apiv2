@@ -21,7 +21,7 @@ class Beer extends Component {
 			<div className="beerFrame">
 			<div className="beerBox">
 				<div className="beerName">{this.props.beer.name}</div>
-				<p>{this.props.beer.website_url}XXX</p>
+				<p>{this.props.beer.website_url}</p>
 				<p>{this.props.beer.brewery_type}</p>
 				{/* <img alt="pic of beer" style={{ width: "30px" }} src={this.props.beer.image_url}></img> */}
 				<p style={{ fontStyle: "italic", fontWeight: "bold" }}>
